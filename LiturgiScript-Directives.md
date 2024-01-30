@@ -1,0 +1,1 @@
+It is important to note that to properly understand any of this, you must know what a **directive** is in LiturgiScript, as well as the basic structure of an **argument field**. To learn this, read the article on the [[Structure of a Script Instruction]].
